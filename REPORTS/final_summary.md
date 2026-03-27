@@ -15,7 +15,4 @@
 - T005 QA and Final Verification: complete (commit: n/a)
 
 ## Git Status
-Working tree still has changes:
-```
-M TASKS/000_flow_manifest.md
-```
+Clean working tree.

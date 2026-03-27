@@ -1,4 +1,7 @@
+import os
 from fastapi import FastAPI
+
+PORT = int(os.getenv("PORT", "3001"))
 
 app = FastAPI(
     title="CyberClaw Lab Backend",
@@ -19,4 +22,4 @@ async def health_check():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="0.0.0.0", port=PORT)

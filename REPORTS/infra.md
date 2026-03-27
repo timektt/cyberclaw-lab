@@ -3,11 +3,12 @@
 ## Summary
 Created Docker-based runtime infrastructure for CyberClaw Lab project.
 
-## Files Created
+## Files Created/Updated
 
 ### Docker Orchestration
 - `docker-compose.yml` - Multi-service compose configuration
 - `backend/Dockerfile` - Python/FastAPI container
+- `backend/main.py` - FastAPI app with configurable port via PORT env var
 - `frontend/Dockerfile` - Nginx static file server container
 - `frontend/nginx.conf` - Nginx configuration with API proxy
 
@@ -18,31 +19,32 @@ Created Docker-based runtime infrastructure for CyberClaw Lab project.
 │              cyberclaw-network              │
 │                                             │
 │  ┌──────────────┐    ┌──────────────┐      │
-│  │   backend    │    │   frontend   │      │
-│  │  :3001       │◄───│  :3000       │      │
+│  │   backend    │◄───│   frontend   │      │
+│  │  :3001       │    │  :80         │      │
 │  │ (FastAPI)    │    │  (nginx)     │      │
 │  └──────────────┘    └──────────────┘      │
-│         │                   ▲              │
+│         ▲                   │              │
 └─────────┼───────────────────┼──────────────┘
           │                   │
-    (exposed ports)     (exposed port)
+    (exposed :3001)     (exposed :8080)
 ```
 
 ## Services
 
-| Service   | Port | Description              |
-|-----------|------|--------------------------|
-| frontend  | 3000 | Static UI (nginx)        |
-| backend   | 3001 | FastAPI REST API         |
+| Service   | Internal Port | External Port | Description              |
+|-----------|---------------|---------------|--------------------------|
+| frontend  | 80            | 8080          | Static UI (nginx)        |
+| backend   | 3001          | 3001          | FastAPI REST API         |
 
 ## How to Run
 
 ### Prerequisites
 - Docker
-- Docker Compose
+- Docker Compose v3.8+
 
 ### Start All Services
 ```bash
+cd /workspace/projects/cyberclaw-lab
 docker-compose up -d
 ```
 
@@ -64,21 +66,32 @@ docker-compose up -d
 
 ## Access
 
-| Service     | URL                        |
-|-------------|----------------------------|
-| Frontend    | http://localhost:3000      |
-| Backend API | http://localhost:3001      |
-| API /health | http://localhost:3001/health |
+| Service     | URL                           |
+|-------------|-------------------------------|
+| Frontend    | http://localhost:8080         |
+| Backend API | http://localhost:3001         |
+| API /health | http://localhost:3001/health  |
 
-## Environment
+## Environment Variables
 
-No environment variables required for MVP. The frontend proxies API requests through nginx to the backend service.
+| Variable | Default | Description              |
+|----------|---------|--------------------------|
+| PORT     | 3001    | Backend server port      |
 
 ## Health Checks
 
 Both containers have health checks configured:
-- Backend: `curl -f http://localhost:3001/health`
-- Frontend: `wget --no-verbose http://localhost:3000/`
+- Backend: `wget -q --spider http://localhost:3001/health`
+- Frontend: `wget --no-verbose http://localhost/`
+
+## VPS Deployment Notes
+
+For VPS deployment:
+1. Ensure Docker and Docker Compose are installed
+2. Clone the repository
+3. Run `docker-compose up -d`
+4. Consider using a reverse proxy (nginx/Caddy) for SSL termination
+5. Map external ports as needed (current: 8080 frontend, 3001 backend)
 
 ## Status
 

@@ -36,7 +36,7 @@
 | docker-compose.yml referenced non-existent `docker/Dockerfile.backend` and `docker/Dockerfile.frontend` | **Blocker** | ✅ Fixed | Updated paths to `backend/Dockerfile` and `frontend/Dockerfile` |
 | Backend healthcheck used `wget` but container has `curl` | Minor | ✅ Fixed | Updated healthcheck to use `curl -f` |
 
-**Commit:** `5b1ecff` - "T005 QA: Fix docker-compose.yml Dockerfile paths"
+**Commit:** `5aaec75` (healthcheck fix), `1e85d8a` (manifest update) - "T005 QA: Fix docker-compose.yml Dockerfile paths"
 
 ## Test Results
 

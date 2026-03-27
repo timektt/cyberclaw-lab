@@ -1,6 +1,6 @@
 # Team Flow Manifest
 
-- Run ID: `20260327T122326Z`
+- Run ID: `20260327T140216Z`
 - Project: `cyberclaw-lab`
 - Status: `active`
 - Autopilot: `True`
@@ -46,12 +46,12 @@ Build a minimal starter project with backend, frontend, docker, QA, and final su
 - Commit: `n/a`
 
 ### T005 QA and Final Verification
-- Owner: `Xavire`
+- Owner: `Sylus`
 - Room: `qa-room`
 - Status: `complete`
 - Dispatched: `2026-03-27T12:30:00Z`
-- Completed: `2026-03-27T12:32:00Z`
-- Commit: `8177578`
+- Completed: `2026-03-27T14:07:00Z`
+- Commit: `5aaec75`
 
 ### T006 Final Summary
 - Owner: `Rafayel`

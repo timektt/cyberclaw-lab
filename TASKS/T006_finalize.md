@@ -1,24 +1,29 @@
 # T006 Final Summary
 
-Run ID: `20260327T122318Z`
+Run ID: `20260420T203804Z`
 Owner: Rafayel
 Target room: logs
 Status: pending
-PROJECT_ROOT: `/workspace/projects/cyberclaw-lab`
-HOST_PROJECT_ROOT: `/root/.openclaw/workspace/projects/cyberclaw-lab`
-Repo: `https://github.com/timektt/cyberclaw-lab.git`
+PROJECT_ROOT: `/workspace/projects/codex-phase2-smoketest`
+HOST_PROJECT_ROOT: `/root/.openclaw/workspace/projects/codex-phase2-smoketest`
+Repo: `git@github.com:timektt/cyberclaw-lab.git`
 Branch: `main`
+Run thread: `https://discord.com/channels/1473783766680862722/1495886295279337582`
 
 ## Goal
 Write the final project summary, ensure git state is recorded, and close the run.
 
 ## Requirement
-Build a minimal starter project with backend, frontend, docker, QA, and final summary
+Smoke test phase 2 thread-run routing only. Do not implement product changes. Validate that one run creates one Discord thread and dispatches T001 only.
 
 ## Run Guard
-- Only act on messages that include `RUN_ID: 20260327T122318Z`
+- Only act on messages that include `RUN_ID: 20260420T203804Z`
 - Ignore queued or stale follow-ups that do not include this exact run ID
 - If TASKS/000_flow_manifest.md shows a newer run ID, follow the newer run and ignore this task
+
+## Phase Rule
+- If this phase is not needed, still create the expected report file and write `NOT NEEDED`, the reason, and the evidence used to make that decision.
+- If this phase makes code or config changes, run the relevant checks before you claim it is done.
 
 ## Expected Files
 - `REPORTS/final_summary.md`

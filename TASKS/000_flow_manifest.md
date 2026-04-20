@@ -1,62 +1,63 @@
 # Team Flow Manifest
 
-- Run ID: `20260327T142315Z`
-- Project: `cyberclaw-lab`
-- Status: `completed`
-- Autopilot: `True`
+- Run ID: `20260420T203804Z`
+- Project: `codex-phase2-smoketest`
+- Status: `active`
+- Autopilot: `False`
 - Repo: `git@github.com:timektt/cyberclaw-lab.git`
 - Branch: `main`
-- PROJECT_ROOT: `/workspace/projects/cyberclaw-lab`
-- HOST_PROJECT_ROOT: `/root/.openclaw/workspace/projects/cyberclaw-lab`
+- PROJECT_ROOT: `/workspace/projects/codex-phase2-smoketest`
+- HOST_PROJECT_ROOT: `/root/.openclaw/workspace/projects/codex-phase2-smoketest`
+- Run thread: `https://discord.com/channels/1473783766680862722/1495886295279337582`
 
 ## Requirement
-Build a minimal starter project with backend, frontend, docker, QA, and final summary
+Smoke test phase 2 thread-run routing only. Do not implement product changes. Validate that one run creates one Discord thread and dispatches T001 only.
 
 ## Phase Status
-### T001 Foundation and Planning
+### T001 Requirement Analysis and Plan
 - Owner: `Sylus`
 - Room: `handoff`
-- Status: `complete`
-- Dispatched: `2026-03-27T14:23:16Z`
-- Completed: `2026-03-27T14:24:24Z`
+- Status: `pending`
+- Dispatched: `not yet`
+- Completed: `not yet`
 - Commit: `n/a`
 
-### T002 Backend Implementation
-- Owner: `Xavire`
-- Room: `backend-room`
-- Status: `complete`
-- Dispatched: `2026-03-27T14:24:27Z`
-- Completed: `2026-03-27T14:25:06Z`
-- Commit: `n/a`
-
-### T003 Frontend Implementation
+### T002 Frontend Pass
 - Owner: `Xavire`
 - Room: `frontend-room`
-- Status: `complete`
-- Dispatched: `2026-03-27T14:25:10Z`
-- Completed: `2026-03-27T14:25:54Z`
+- Status: `pending`
+- Dispatched: `not yet`
+- Completed: `not yet`
 - Commit: `n/a`
 
-### T004 Infrastructure and Runtime
+### T003 Backend Pass
+- Owner: `Xavire`
+- Room: `backend-room`
+- Status: `pending`
+- Dispatched: `not yet`
+- Completed: `not yet`
+- Commit: `n/a`
+
+### T004 DevOps and Runtime Pass
 - Owner: `Zayne`
 - Room: `devops-room`
-- Status: `complete`
-- Dispatched: `2026-03-27T14:25:57Z`
-- Completed: `2026-03-27T14:26:36Z`
+- Status: `pending`
+- Dispatched: `not yet`
+- Completed: `not yet`
 - Commit: `n/a`
 
 ### T005 QA and Final Verification
 - Owner: `Sylus`
 - Room: `qa-room`
-- Status: `complete`
-- Dispatched: `2026-03-27T14:26:40Z`
-- Completed: `2026-03-27T14:27:15Z`
+- Status: `pending`
+- Dispatched: `not yet`
+- Completed: `not yet`
 - Commit: `n/a`
 
 ### T006 Final Summary
 - Owner: `Rafayel`
 - Room: `logs`
-- Status: `complete`
+- Status: `pending`
 - Dispatched: `not yet`
-- Completed: `2026-03-27T14:27:16Z`
+- Completed: `not yet`
 - Commit: `n/a`
